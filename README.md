@@ -25,6 +25,7 @@ tls_append_default_CA = yes
 Version
 -------
 
+* `4.1.1` --- Updated molecule test setup
 * `4.1.0` --- Added support for RHEL10. The role now supports os_family = redhat.
 * `4.0.1` --- Changed testing to Ansible Molecule
 * `4.0.0` --- Updated for ansible-core 2.16. Removed support for Ubuntu Bionic and Ubuntu Xenial.
@@ -83,9 +84,9 @@ Variables are kept in the `host_vars` or `group_vars` folder usually. Defining e
 Testing
 -------
 
-Testing is done using Ansible Molecule. It uses Vagrant with libvirt as backend.
+Testing is done using Ansible Molecule. It uses our libvirt-provision role as backend.
 
-To run full test run:
+To run test:
 
 ```bash
 molecule test
@@ -96,13 +97,9 @@ To run test step by step run:
 ```bash
 molecule create
 molecule converge
+molecule idempotence
 molecule verify
 molecule destroy
-```
-
-To run toward specific scenario use `-s` option.
-```
-molecule test -s ubuntu
 ```
 
 License
