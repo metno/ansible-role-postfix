@@ -6,6 +6,7 @@ driver:
     login_cmd_template: "ssh -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no -l {user} {address}"
 
 platforms:
+  - name: postfix-resolute
   - name: postfix-noble
   - name: postfix-jammy
   - name: postfix-alma8
