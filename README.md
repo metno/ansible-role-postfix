@@ -25,6 +25,7 @@ tls_append_default_CA = yes
 Version
 -------
 
+* `5.0.1` --- Added support for ansible 2.22
 * `5.0.0` --- Added support for ubuntu 26.04, removed support for ubuntu 20.04
 * `4.1.1` --- Updated molecule test setup
 * `4.1.0` --- Added support for RHEL10. The role now supports os_family = redhat.
