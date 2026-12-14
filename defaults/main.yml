@@ -10,8 +10,8 @@ postfix_default_main_cf:
   biff: "no"
   inet_interfaces: 127.0.0.1, [::1]
   mydestination: ${myhostname} localhost.${mydomain} localhost
-  mydomain: '{{ ansible_domain }}'
-  myhostname: '{{ ansible_fqdn }}'
+  mydomain: "{{ ansible_facts['domain'] }}"
+  myhostname: "{{ ansible_facts['fqdn'] }}"
   mynetworks_style: host
   myorigin: ${myhostname}
   relaydomain: ${mydomain}
